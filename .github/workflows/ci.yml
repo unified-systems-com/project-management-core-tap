@@ -21,7 +21,7 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    # Pinned to unified-systems-com/tap main at da212f5c0cf73d50d644f1c608e14b47515ccee8 (2026-10-13).
-    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@4c715006f3a71a2442d68705e689978eed1760d7
+    # Pinned to unified-systems-com/tap v0.7.1 (9556e3670b1bc90351bae0b89fd4bb5f6fc2e831), the manifest's requires_tap floor.
+    uses: unified-systems-com/tap/.github/workflows/plugin-ci.yml@9556e3670b1bc90351bae0b89fd4bb5f6fc2e831
     with:
       plugin_slug: project_management_core
