@@ -1,0 +1,9 @@
+# Changelog
+
+## [0.1.1](https://github.com/unified-systems-com/project-management-core-tap/compare/v0.1.0...v0.1.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/project-management-core-tap/issues/1760)) ([d0e1826](https://github.com/unified-systems-com/project-management-core-tap/commit/d0e1826d2b3345b7f4ebe073c1a6bf318de5d3bd))
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/project-management-core-tap/issues/1760)) ([b771a2e](https://github.com/unified-systems-com/project-management-core-tap/commit/b771a2ebcaa6952015d44ad7959dc5c2f550b4fd))
