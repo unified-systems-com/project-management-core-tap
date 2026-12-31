@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/unified-systems-com/project-management-core-tap/compare/v0.1.1...v0.2.0) (2026-12-31)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires tap 0.10; tap 0.9 and earlier are no longer supported.
+
+### Bug Fixes
+
+* run on tap 0.10 ([4612321](https://github.com/unified-systems-com/project-management-core-tap/commit/4612321c2825a78e02a303bbfcfa921d5cdc6d40))
+
 ## [0.1.1](https://github.com/unified-systems-com/project-management-core-tap/compare/v0.1.0...v0.1.1) (2026-12-08)
 
 
